@@ -75,12 +75,12 @@ jobs:
           condition_production: ${{ env.condition_production }}
           domain_production: https://web-deployment-action.openrailassociation.org
           domain_preview: https://web-preview.openrailassociation.org
-          dir_base: "/var/www/virtual/openrail"
+          dir_base: "/var/www/virtual/orasites"
           dir_production: "web-deployment-action.openrailassociation.org"
           dir_preview_base: "web-preview.openrailassociation.org"
           dir_preview_subdir: ${{ env.dir_preview_subdir }}
-          ssh_host: uberspace1.openrailassociation.org
-          ssh_user: openrail
+          ssh_host: sites.uberspace.openrailassociation.org
+          ssh_user: orasites
           ssh_key: ${{ secrets.SSH_PRIVATE_KEY }}
           linkchecker_exclude: "example.com,example.org"
           linkchecker_include_fragments: true
