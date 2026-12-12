@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.3](https://github.com/OpenRailAssociation/web-deployment-action/compare/v1.4.2...v1.4.3) (2026-12-12)
+
+
+### ⚙️ Chores
+
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#91](https://github.com/OpenRailAssociation/web-deployment-action/issues/91)) ([295936a](https://github.com/OpenRailAssociation/web-deployment-action/commit/295936ae71a99bcc0556ee8c2039b5d4480c8e43))
+
 ## [1.4.2](https://github.com/OpenRailAssociation/web-deployment-action/compare/v1.4.1...v1.4.2) (2026-12-10)
 
 
