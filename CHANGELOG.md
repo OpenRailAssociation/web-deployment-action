@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.4.3](https://github.com/OpenRailAssociation/web-deployment-action/compare/v1.4.2...v1.4.3) (2026-12-22)
+
+
+### ⚙️ Chores
+
+* **deps:** update github actions group ([#97](https://github.com/OpenRailAssociation/web-deployment-action/issues/97)) ([7c6fd59](https://github.com/OpenRailAssociation/web-deployment-action/commit/7c6fd599b802dd2063c8d4236556713925d1f734))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#91](https://github.com/OpenRailAssociation/web-deployment-action/issues/91)) ([295936a](https://github.com/OpenRailAssociation/web-deployment-action/commit/295936ae71a99bcc0556ee8c2039b5d4480c8e43))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#93](https://github.com/OpenRailAssociation/web-deployment-action/issues/93)) ([179e0c2](https://github.com/OpenRailAssociation/web-deployment-action/commit/179e0c2a322e9241c336e71180084ba262b382d7))
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#96](https://github.com/OpenRailAssociation/web-deployment-action/issues/96)) ([b69d213](https://github.com/OpenRailAssociation/web-deployment-action/commit/b69d2132b4fc5e060ec4322a22efcb46f44f1e37))
+* **deps:** update openrailassociation/web-deployment-action action to v1.4.2 ([#95](https://github.com/OpenRailAssociation/web-deployment-action/issues/95)) ([61e596c](https://github.com/OpenRailAssociation/web-deployment-action/commit/61e596c1c418dd7cc0878ed56c30bc874cc47c56))
+
 ## [1.4.2](https://github.com/OpenRailAssociation/web-deployment-action/compare/v1.4.1...v1.4.2) (2026-12-10)
 
 
